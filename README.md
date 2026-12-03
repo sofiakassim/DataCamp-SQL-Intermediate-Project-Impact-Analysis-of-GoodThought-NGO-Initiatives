@@ -48,7 +48,7 @@ LIMIT 5;
 2  Assignment_4114  North                        2778.57  Organization
 3  Assignment_1765   West                        2626.98  Organization
 4   Assignment_268   East                        2488.69    Individual
-
+```
 
 
 ```sql
@@ -92,4 +92,4 @@ WHERE
 1  Assignment_2253  North          9.99                    1
 2  Assignment_3547  South         10.00                    1
 3  Assignment_2794   West          9.99                    2
-
+```
