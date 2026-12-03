@@ -15,4 +15,6 @@ Refer to the below ERD diagram for a visual representation of the relationships 
 
 
 You will execute SQL queries to answer two questions, as listed in the instructions. Good luck!
-!([Uploading eddc7a01-f174-46f3-9ca7-2b07c28e161c…]()
+!<img width="835" height="450" alt="datacamp schema1" src="https://github.com/user-attachments/assets/35086a90-5b7d-4cc9-bfe0-0623559ca5aa" />
+
+
