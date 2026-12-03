@@ -1,6 +1,5 @@
 # DataCamp-Project-Impact-Analysis-of-GoodThought-NGO-Initiatives
-Link to Workbook; 
-![ngo_project_image](ngo_project_image.jpg)
+Link to Workbook: https://www.datacamp.com/datalab/w/b88c8089-67ed-47f2-8e6d-9e6e6215d1c9/edit
 
 GoodThought NGO has been a catalyst for positive change, focusing its efforts on education, healthcare, and sustainable development to make a significant difference in communities worldwide. With this mission, GoodThought has orchestrated an array of assignments aimed at uplifting underprivileged populations and fostering long-term growth.
 
@@ -42,10 +41,17 @@ ORDER BY
 	rounded_total_donation_amount DESC
 LIMIT 5;
 ```
+```text
+   assignment_name region  rounded_total_donation_amount    donor_type
+0  Assignment_3033   East                        3840.66    Individual
+1   Assignment_300   West                        3133.98  Organization
+2  Assignment_4114  North                        2778.57  Organization
+3  Assignment_1765   West                        2626.98  Organization
+4   Assignment_268   East                        2488.69    Individual
 
 
 
-```
+```sql
 - top_regional_impact_assignments
 WITH donation_counts AS (
 	SELECT
@@ -80,4 +86,10 @@ FROM
 WHERE
 	rank_in_region = 1
 ```
+```text
+   assignment_name region  impact_score  num_total_donations
+0   Assignment_316   East         10.00                    2
+1  Assignment_2253  North          9.99                    1
+2  Assignment_3547  South         10.00                    1
+3  Assignment_2794   West          9.99                    2
 
