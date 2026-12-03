@@ -1,4 +1,4 @@
-# DataCamp-Project-Impact-Analysis-of-GoodThought-NGO-Initiatives
+# Project-Impact-Analysis-of-GoodThought-NGO-Initiatives
 Link to Workbook: https://www.datacamp.com/datalab/w/b88c8089-67ed-47f2-8e6d-9e6e6215d1c9/edit
 
 GoodThought NGO has been a catalyst for positive change, focusing its efforts on education, healthcare, and sustainable development to make a significant difference in communities worldwide. With this mission, GoodThought has orchestrated an array of assignments aimed at uplifting underprivileged populations and fostering long-term growth.
